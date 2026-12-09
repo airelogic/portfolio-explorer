@@ -14,9 +14,15 @@ pr:
     - "develop"
 
 pool:
-  vmImage: 'ubuntu-20.04'
+  vmImage: 'ubuntu-24.04'
 
-steps:      
+steps:
+  # The build tooling (@rollup/plugin-terser, Vite in the demo app) needs Node 20+
+  - task: NodeTool@0
+    displayName: "Use Node 24"
+    inputs:
+      versionSpec: '24.x'
+
   - task: Npm@1
     displayName: "NPM Install"
     inputs:
