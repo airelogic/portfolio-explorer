@@ -40,5 +40,9 @@ export interface PortfolioArea extends PortfolioItemBase {
   dept?: string;
   responsiblePerson?: Person[];
   team: Person[];
+  /**
+   * Number of distinct people actively working on the project, including the
+   * responsible person. The area of the project's team bar is proportional to it.
+   */
   scale: number;
 }
