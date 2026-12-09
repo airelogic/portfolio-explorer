@@ -22,7 +22,13 @@ export const TEAM_BAR_MIN_WIDTH = 2;
  * sizing by width alone makes large teams look disproportionately big.
  */
 export function teamBarWidth(headcount: number, maxHeadcount: number): number {
-  if (!(headcount > 0) || !(maxHeadcount > 0)) {
+  // Missing, invalid or non-positive values draw no bar
+  if (
+    !Number.isFinite(headcount) ||
+    !Number.isFinite(maxHeadcount) ||
+    headcount <= 0 ||
+    maxHeadcount <= 0
+  ) {
     return 0;
   }
 

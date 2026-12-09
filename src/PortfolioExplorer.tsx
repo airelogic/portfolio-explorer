@@ -45,9 +45,11 @@ export class PortfolioExplorer extends Component<
       [] as PortfolioArea[]
     );
 
-    // Bars are sized relative to the project with the largest team
+    // Bars are sized relative to the project with the largest team.
+    // Skip missing or invalid scales so one bad project can't hide every bar.
     const maxHeadcount = projects.reduce(
-      (max, area) => Math.max(max, area.scale),
+      (max, area) =>
+        Number.isFinite(area.scale) ? Math.max(max, area.scale) : max,
       0
     );
 
