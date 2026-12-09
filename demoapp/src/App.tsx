@@ -1,4 +1,5 @@
 import { PortfolioExplorer } from '../../src/PortfolioExplorer';
+import sizingData from './data/exampleDataSizing.json';
 
 function App() {
   return (
@@ -6,9 +7,7 @@ function App() {
       { /* @ts-ignore */ }
       <PortfolioExplorer
         title="test"
-        portfolio={{
-          portfolioGroups: []
-        }}
+        portfolio={sizingData}
         areaonclick={console.log}
         portfolioAreaOnClick={console.log}
         portfoliooversightonclick={console.log}

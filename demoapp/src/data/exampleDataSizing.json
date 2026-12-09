@@ -1,0 +1,469 @@
+{
+  "portfolio": "Team bar sizing edge cases",
+  "portfolioGroups": [
+    {
+      "title": "Large",
+      "description": "One large project sets the maximum",
+      "groupResponsiblePerson": [],
+      "areas": [
+        {
+          "id": "1",
+          "title": "Big (40)",
+          "description": "Project with 40 people actively assigned.",
+          "startDate": null,
+          "endDate": null,
+          "responsiblePerson": [
+            {
+              "name": "Ben Lead1",
+              "email": "lead1@example.com"
+            }
+          ],
+          "team": [
+            {
+              "name": "Ada P1x0",
+              "email": "p1x0@example.com"
+            },
+            {
+              "name": "Ben P1x1",
+              "email": "p1x1@example.com"
+            },
+            {
+              "name": "Cal P1x2",
+              "email": "p1x2@example.com"
+            },
+            {
+              "name": "Dee P1x3",
+              "email": "p1x3@example.com"
+            },
+            {
+              "name": "Eli P1x4",
+              "email": "p1x4@example.com"
+            },
+            {
+              "name": "Fay P1x5",
+              "email": "p1x5@example.com"
+            },
+            {
+              "name": "Gus P1x6",
+              "email": "p1x6@example.com"
+            },
+            {
+              "name": "Hal P1x7",
+              "email": "p1x7@example.com"
+            },
+            {
+              "name": "Ivy P1x8",
+              "email": "p1x8@example.com"
+            },
+            {
+              "name": "Jon P1x9",
+              "email": "p1x9@example.com"
+            },
+            {
+              "name": "Ada P1x10",
+              "email": "p1x10@example.com"
+            },
+            {
+              "name": "Ben P1x11",
+              "email": "p1x11@example.com"
+            },
+            {
+              "name": "Cal P1x12",
+              "email": "p1x12@example.com"
+            },
+            {
+              "name": "Dee P1x13",
+              "email": "p1x13@example.com"
+            },
+            {
+              "name": "Eli P1x14",
+              "email": "p1x14@example.com"
+            },
+            {
+              "name": "Fay P1x15",
+              "email": "p1x15@example.com"
+            },
+            {
+              "name": "Gus P1x16",
+              "email": "p1x16@example.com"
+            },
+            {
+              "name": "Hal P1x17",
+              "email": "p1x17@example.com"
+            },
+            {
+              "name": "Ivy P1x18",
+              "email": "p1x18@example.com"
+            },
+            {
+              "name": "Jon P1x19",
+              "email": "p1x19@example.com"
+            },
+            {
+              "name": "Ada P1x20",
+              "email": "p1x20@example.com"
+            },
+            {
+              "name": "Ben P1x21",
+              "email": "p1x21@example.com"
+            },
+            {
+              "name": "Cal P1x22",
+              "email": "p1x22@example.com"
+            },
+            {
+              "name": "Dee P1x23",
+              "email": "p1x23@example.com"
+            },
+            {
+              "name": "Eli P1x24",
+              "email": "p1x24@example.com"
+            },
+            {
+              "name": "Fay P1x25",
+              "email": "p1x25@example.com"
+            },
+            {
+              "name": "Gus P1x26",
+              "email": "p1x26@example.com"
+            },
+            {
+              "name": "Hal P1x27",
+              "email": "p1x27@example.com"
+            },
+            {
+              "name": "Ivy P1x28",
+              "email": "p1x28@example.com"
+            },
+            {
+              "name": "Jon P1x29",
+              "email": "p1x29@example.com"
+            },
+            {
+              "name": "Ada P1x30",
+              "email": "p1x30@example.com"
+            },
+            {
+              "name": "Ben P1x31",
+              "email": "p1x31@example.com"
+            },
+            {
+              "name": "Cal P1x32",
+              "email": "p1x32@example.com"
+            },
+            {
+              "name": "Dee P1x33",
+              "email": "p1x33@example.com"
+            },
+            {
+              "name": "Eli P1x34",
+              "email": "p1x34@example.com"
+            },
+            {
+              "name": "Fay P1x35",
+              "email": "p1x35@example.com"
+            },
+            {
+              "name": "Gus P1x36",
+              "email": "p1x36@example.com"
+            },
+            {
+              "name": "Hal P1x37",
+              "email": "p1x37@example.com"
+            },
+            {
+              "name": "Ivy P1x38",
+              "email": "p1x38@example.com"
+            }
+          ],
+          "scale": 40
+        },
+        {
+          "id": "2",
+          "title": "Medium (20)",
+          "description": "Project with 20 people actively assigned.",
+          "startDate": null,
+          "endDate": null,
+          "responsiblePerson": [
+            {
+              "name": "Cal Lead2",
+              "email": "lead2@example.com"
+            }
+          ],
+          "team": [
+            {
+              "name": "Ada P2x0",
+              "email": "p2x0@example.com"
+            },
+            {
+              "name": "Ben P2x1",
+              "email": "p2x1@example.com"
+            },
+            {
+              "name": "Cal P2x2",
+              "email": "p2x2@example.com"
+            },
+            {
+              "name": "Dee P2x3",
+              "email": "p2x3@example.com"
+            },
+            {
+              "name": "Eli P2x4",
+              "email": "p2x4@example.com"
+            },
+            {
+              "name": "Fay P2x5",
+              "email": "p2x5@example.com"
+            },
+            {
+              "name": "Gus P2x6",
+              "email": "p2x6@example.com"
+            },
+            {
+              "name": "Hal P2x7",
+              "email": "p2x7@example.com"
+            },
+            {
+              "name": "Ivy P2x8",
+              "email": "p2x8@example.com"
+            },
+            {
+              "name": "Jon P2x9",
+              "email": "p2x9@example.com"
+            },
+            {
+              "name": "Ada P2x10",
+              "email": "p2x10@example.com"
+            },
+            {
+              "name": "Ben P2x11",
+              "email": "p2x11@example.com"
+            },
+            {
+              "name": "Cal P2x12",
+              "email": "p2x12@example.com"
+            },
+            {
+              "name": "Dee P2x13",
+              "email": "p2x13@example.com"
+            },
+            {
+              "name": "Eli P2x14",
+              "email": "p2x14@example.com"
+            },
+            {
+              "name": "Fay P2x15",
+              "email": "p2x15@example.com"
+            },
+            {
+              "name": "Gus P2x16",
+              "email": "p2x16@example.com"
+            },
+            {
+              "name": "Hal P2x17",
+              "email": "p2x17@example.com"
+            },
+            {
+              "name": "Ivy P2x18",
+              "email": "p2x18@example.com"
+            }
+          ],
+          "scale": 20
+        },
+        {
+          "id": "3",
+          "title": "Ten (10)",
+          "description": "Project with 10 people actively assigned.",
+          "startDate": null,
+          "endDate": null,
+          "responsiblePerson": [
+            {
+              "name": "Dee Lead3",
+              "email": "lead3@example.com"
+            }
+          ],
+          "team": [
+            {
+              "name": "Ada P3x0",
+              "email": "p3x0@example.com"
+            },
+            {
+              "name": "Ben P3x1",
+              "email": "p3x1@example.com"
+            },
+            {
+              "name": "Cal P3x2",
+              "email": "p3x2@example.com"
+            },
+            {
+              "name": "Dee P3x3",
+              "email": "p3x3@example.com"
+            },
+            {
+              "name": "Eli P3x4",
+              "email": "p3x4@example.com"
+            },
+            {
+              "name": "Fay P3x5",
+              "email": "p3x5@example.com"
+            },
+            {
+              "name": "Gus P3x6",
+              "email": "p3x6@example.com"
+            },
+            {
+              "name": "Hal P3x7",
+              "email": "p3x7@example.com"
+            },
+            {
+              "name": "Ivy P3x8",
+              "email": "p3x8@example.com"
+            }
+          ],
+          "scale": 10
+        }
+      ]
+    },
+    {
+      "title": "Small",
+      "description": "Small teams that used to be hidden under the lead arc",
+      "areas": [
+        {
+          "id": "4",
+          "title": "Five (5)",
+          "description": "Project with 5 people actively assigned.",
+          "startDate": null,
+          "endDate": null,
+          "responsiblePerson": [
+            {
+              "name": "Eli Lead4",
+              "email": "lead4@example.com"
+            }
+          ],
+          "team": [
+            {
+              "name": "Ada P4x0",
+              "email": "p4x0@example.com"
+            },
+            {
+              "name": "Ben P4x1",
+              "email": "p4x1@example.com"
+            },
+            {
+              "name": "Cal P4x2",
+              "email": "p4x2@example.com"
+            },
+            {
+              "name": "Dee P4x3",
+              "email": "p4x3@example.com"
+            }
+          ],
+          "scale": 5
+        },
+        {
+          "id": "5",
+          "title": "Four (4)",
+          "description": "Project with 4 people actively assigned.",
+          "startDate": null,
+          "endDate": null,
+          "responsiblePerson": [
+            {
+              "name": "Fay Lead5",
+              "email": "lead5@example.com"
+            }
+          ],
+          "team": [
+            {
+              "name": "Ada P5x0",
+              "email": "p5x0@example.com"
+            },
+            {
+              "name": "Ben P5x1",
+              "email": "p5x1@example.com"
+            },
+            {
+              "name": "Cal P5x2",
+              "email": "p5x2@example.com"
+            }
+          ],
+          "scale": 4
+        },
+        {
+          "id": "6",
+          "title": "Three (3)",
+          "description": "Project with 3 people actively assigned.",
+          "startDate": null,
+          "endDate": null,
+          "responsiblePerson": [
+            {
+              "name": "Gus Lead6",
+              "email": "lead6@example.com"
+            }
+          ],
+          "team": [
+            {
+              "name": "Ada P6x0",
+              "email": "p6x0@example.com"
+            },
+            {
+              "name": "Ben P6x1",
+              "email": "p6x1@example.com"
+            }
+          ],
+          "scale": 3
+        },
+        {
+          "id": "7",
+          "title": "Two (2)",
+          "description": "Project with 2 people actively assigned.",
+          "startDate": null,
+          "endDate": null,
+          "responsiblePerson": [
+            {
+              "name": "Hal Lead7",
+              "email": "lead7@example.com"
+            }
+          ],
+          "team": [
+            {
+              "name": "Ada P7x0",
+              "email": "p7x0@example.com"
+            }
+          ],
+          "scale": 2
+        },
+        {
+          "id": "8",
+          "title": "Solo (1)",
+          "description": "Project with 1 people actively assigned.",
+          "startDate": null,
+          "endDate": null,
+          "responsiblePerson": [
+            {
+              "name": "Ivy Lead8",
+              "email": "lead8@example.com"
+            }
+          ],
+          "team": [],
+          "scale": 1
+        }
+      ]
+    },
+    {
+      "title": "Empty",
+      "description": "No active assignments",
+      "areas": [
+        {
+          "id": "9",
+          "title": "Nobody (0)",
+          "description": "Project with 0 people actively assigned.",
+          "startDate": null,
+          "endDate": null,
+          "responsiblePerson": [],
+          "team": [],
+          "scale": 0
+        }
+      ]
+    }
+  ]
+}

@@ -4,6 +4,11 @@ import "./PortfolioExplorer.css";
 import AreaArcSVG from "./AreaArcSVG";
 import PortfolioOversight from "./PortfolioOversight";
 import {
+  LEAD_ARC_RADIUS,
+  TEAM_BAR_INNER_RADIUS,
+  teamBarWidth,
+} from "./teamBarSizing";
+import {
   Portfolio,
   PortfolioArea,
   PortfolioTheme,
@@ -29,30 +34,8 @@ export class PortfolioExplorer extends Component<
   PortfolioExplorerProps,
   PortfolioExplorerState
 > {
-  constructor(props: PortfolioExplorerProps) {
-    super(props);
-  }
-
-  shouldComponentUpdate(
-    nextProps: PortfolioExplorerProps,
-    _: PortfolioExplorerState
-  ) {
-    const oldAreaIds = this.props.portfolio.portfolioGroups
-      .map((x) => x.areas.map((area) => area.id))
-      .filter((x) => x);
-    const newAreaIds = nextProps.portfolio.portfolioGroups.map((x) =>
-      x.areas.map((area) => area.id)
-    );
-
-    return !(
-      oldAreaIds.length === newAreaIds.length &&
-      oldAreaIds.every((id) => newAreaIds.includes(id))
-    );
-  }
-
   render() {
-    const r1 = 60;
-    const strokeWidthMax = 170;
+    const r1 = LEAD_ARC_RADIUS;
 
     const title = this.props.title;
     const { portfolioGroups: areas, portFolioManagementTeam: oversight } = this.props.portfolio;
@@ -62,22 +45,22 @@ export class PortfolioExplorer extends Component<
       [] as PortfolioArea[]
     );
 
-    // Get the max sized project
-    const itemScaleMax = projects.reduce(
+    // Bars are sized relative to the project with the largest team.
+    // Skip missing or invalid scales so one bad project can't hide every bar.
+    const maxHeadcount = projects.reduce(
       (max, area) =>
-        area.scale - 1 > max ? area.scale - 1 : max,
-      -1
+        Number.isFinite(area.scale) ? Math.max(max, area.scale) : max,
+      0
     );
 
-    // Get the max scale of all items
     const spacing = projects.length > 1 ? 2 * projects.length : 0;
     const fullAreaDeg = 360 / projects.length;
     const projDeg = (360 - spacing) / projects.length;
 
     const projectsSVG = projects.map((portfolioItem, index) => {
-      let strokeWidth =
-        strokeWidthMax * ((portfolioItem.scale - 1) / itemScaleMax);
-      let r2 = r1 + strokeWidth / 2;
+      // The bar's stroke is centred on r2, so it spans TEAM_BAR_INNER_RADIUS to TEAM_BAR_INNER_RADIUS + strokeWidth
+      let strokeWidth = teamBarWidth(portfolioItem.scale, maxHeadcount);
+      let r2 = TEAM_BAR_INNER_RADIUS + strokeWidth / 2;
       let pRot = index * fullAreaDeg * -1;
       return (
         <ProjectArcSVG

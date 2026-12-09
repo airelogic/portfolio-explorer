@@ -1,5 +1,6 @@
 import React from 'react';
 import asSVGArc from './GenericArcSVG';
+import { LEAD_ARC_WIDTH } from './teamBarSizing';
 
 export function ProjectLeadArcSVG(props: any) {
 
@@ -8,7 +9,7 @@ export function ProjectLeadArcSVG(props: any) {
         <path {...passThrough}
                 fill="none"
                 stroke={portfolioTheme.itemLead}
-                strokeWidth={17}/>
+                strokeWidth={LEAD_ARC_WIDTH}/>
     );
 }
 
